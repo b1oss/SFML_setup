@@ -10,6 +10,7 @@
 # 	rm -f Game02 *.o
 
 ######################################################################################################
+# create include folder manually -> mkdir include
 # mkdir thirdparty
 # git clone --branch 3.0.2 (or another version) --depth 1 https://github.com/SFML/SFML.git thirdparty/SFML
 
